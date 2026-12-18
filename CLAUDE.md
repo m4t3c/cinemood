@@ -144,7 +144,7 @@ uv run python -m app.recommender.train    # riaddestra il modello
 
 Spuntare le caselle man mano. Ogni fase si chiude con: test verdi, review di Claude, mio commit, 3 domande di verifica.
 
-- [ ] **Fase 0 — Setup**: repo git + repository GitHub, configurazione di git e `gh`, uv, FastAPI "hello world", ruff, pytest, `.env`, `.gitignore`. Issue e milestone per tutte le fasi della roadmap. *(Claude scrive la configurazione, io leggo e capisco; i comandi git li eseguo io)*
+- [x] **Fase 0 — Setup**: repo git + repository GitHub, configurazione di git e `gh`, uv, FastAPI "hello world", ruff, pytest, `.env`, `.gitignore`. Issue e milestone per tutte le fasi della roadmap. *(Claude scrive la configurazione, io leggo e capisco; i comandi git li eseguo io)*
 - [ ] **Fase 1 — Dati base**: modelli `User`, `Movie`, `Rating`, `Subscription`; migrazione Alembic; client TMDB con cache.
 - [ ] **Fase 2 — Import Letterboxd**: upload ZIP, parsing, matching con TMDB, pagina di revisione dei match incerti e dei film non trovati.
 - [ ] **Fase 2b — Versione 0 online**: consigliatore *baseline* senza ML (film ben votati su TMDB nei miei generi preferiti, esclusi quelli visti), pagina minima, login, **primo deploy** su Render + Neon. Obiettivo: avere presto qualcosa di funzionante dall'inizio alla fine e scoprire subito i problemi di deploy.
