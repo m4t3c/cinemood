@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # Scarica il codice del repository nella macchina virtuale.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # Installa uv (con cache); sceglie Python da .python-version.
       - uses: astral-sh/setup-uv@v6
